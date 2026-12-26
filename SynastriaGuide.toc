@@ -1,0 +1,30 @@
+## Interface: 30300
+## Title: Op's Farming Compendium
+## Notes: Collection reminders and farming checklists for Synastria. /sguide
+## Version: 0.3.0
+## SavedVariables: SynastriaGuideDB
+## OptionalDeps: SynastriaCompanionClassic
+
+Cloth.lua
+Armor.lua
+Quests.lua
+Scepter.lua
+Apexis.lua
+SunkenTemple.lua
+Professions.lua
+Fishing.lua
+Ethereum.lua
+MaterialFarms.lua
+HelpfulGoods.lua
+Gold.lua
+Compendium.lua
+VentureBay.lua
+Sunwell.lua
+RaidTokenRewards.lua
+AdditionalRaidTokens.lua
+RaidTokens.lua
+BadgeGear.lua
+EmblemGear.lua
+ArgentTournament.lua
+Journal.lua
+Window.lua
